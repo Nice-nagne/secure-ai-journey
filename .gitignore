@@ -205,3 +205,11 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# Large data files
+archive.zip
+parsed_apache_logs.csv
+
+# Optional: Ignore all zip and csv files in the future
+*.zip
+*.csv
